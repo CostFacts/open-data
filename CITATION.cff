@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below and credit the original sources listed in README.md."
+title: "CostFacts open data: AI work cost facts"
+type: dataset
+authors:
+  - name: "CostFacts"
+version: "0.1.0"
+date-released: "2026-12-18"
+license: CC-BY-4.0
+url: "https://costfacts.net"
+keywords:
+  - AI pricing
+  - AI video cost
+  - GPU rental prices
+  - subscription plans

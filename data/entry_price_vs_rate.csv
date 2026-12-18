@@ -1,0 +1,179 @@
+model,resolution,audio,options,lowest_rate_option,lowest_rate_usd_per_s,lowest_rate_pay_to_start_usd,lowest_entry_option,lowest_entry_usd_per_s,lowest_entry_pay_to_start_usd,diverges,clip_seconds,method,computed_at
+Flux.3 Video,1080p,on,5,Runware API,0.2400,2.40,Runware API,0.2400,2.40,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Flux.3 Video,1080p,unspecified,9,fal.ai API,0.2900,2.90,fal.ai API,0.2900,2.90,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Flux.3 Video,2k,unspecified,3,fal.ai API,0.3200,3.20,fal.ai API,0.3200,3.20,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Flux.3 Video,4k,unspecified,3,fal.ai API,0.4700,4.70,fal.ai API,0.4700,4.70,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Flux.3 Video,720p,on,8,CometAPI API,0.1360,1.36,CometAPI API,0.1360,1.36,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Flux.3 Video,720p,unspecified,9,fal.ai API,0.1700,1.70,fal.ai API,0.1700,1.70,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.1,1080p,on,5,Atlas Cloud API,0.1440,1.44,Atlas Cloud API,0.1440,1.44,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.1,1080p,unspecified,11,Picsart Pro,0.1500,15.00,Picsart API,0.1520,1.52,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.1,360p,on,4,fal.ai API,0.0300,0.30,fal.ai API,0.0300,0.30,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.1,360p,unspecified,11,Picsart API,0.0338,0.34,Picsart API,0.0338,0.34,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.1,4k,on,5,Atlas Cloud API,0.2790,2.79,Atlas Cloud API,0.2790,2.79,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.1,4k,unspecified,11,Picsart Pro,0.3000,15.00,Picsart API,0.3041,3.04,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.1,720p,on,6,Atlas Cloud API,0.0990,0.99,Atlas Cloud API,0.0990,0.99,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.1,720p,unspecified,11,Picsart Pro,0.0900,15.00,Picsart API,0.1014,1.01,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.2,1080p,on,11,Atlas Cloud API,0.0874,0.87,Atlas Cloud API,0.0874,0.87,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.2,1080p,unspecified,9,OpenArt Wonder,0.1155,240.00,Picsart API,0.1520,1.52,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.2,360p,on,9,Krea API,0.0200,0.20,Krea API,0.0200,0.20,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.2,360p,unspecified,13,Google Flow (Veo 3.1) Google AI Ultra 20x,0.0080,199.99,Runware API,0.0240,0.24,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.2,4k,on,11,Atlas Cloud API,0.1708,1.71,Atlas Cloud API,0.1708,1.71,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.2,4k,unspecified,9,OpenArt Wonder,0.2400,240.00,Picsart API,0.3041,3.04,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.2,720p,on,14,APIModels API,0.0450,0.45,APIModels API,0.0450,0.45,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Gemini Omni 1.2,720p,unspecified,13,Google Flow (Veo 3.1) Google AI Ultra 20x,0.0240,199.99,Picsart API,0.1014,1.01,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1,1080p,off,14,OpenArt Wonder,0.1585,240.00,fal.ai API,0.2000,2.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1,1080p,on,16,OpenArt Wonder,0.3057,240.00,Google Flow (Veo 3.1) API,0.4000,4.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1,1080p,unspecified,5,Hailuo AI (MiniMax) Pro,0.1267,38.00,Lovart Starter,0.2470,19.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1,4k,off,11,OpenArt Wonder,0.3057,240.00,AI/ML API API,0.4000,4.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1,4k,on,11,OpenArt Wonder,0.4528,240.00,Google Flow (Veo 3.1) API,0.6000,6.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1,720p,off,12,OpenArt Wonder,0.1585,240.00,AI/ML API API,0.2000,2.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1,720p,on,15,"Elyum AI Ultra (30,000 credits)",0.2622,207.00,CometAPI API,0.3200,3.20,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1,720p,unspecified,5,Hailuo AI (MiniMax) Standard,0.1575,10.50,Hailuo AI (MiniMax) Standard,0.1575,10.50,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Fast,1080p,off,16,OpenArt Wonder,0.0792,240.00,WaveSpeed API,0.1000,1.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Fast,1080p,on,18,OpenArt Wonder,0.0906,240.00,Google Flow (Veo 3.1) API,0.1200,1.20,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Fast,1080p,unspecified,5,Lovart Ultimate,0.0737,199.00,Hailuo AI (MiniMax) Standard,0.0788,10.50,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Fast,4k,off,13,OpenArt Wonder,0.2264,240.00,AI/ML API API,0.2500,2.50,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Fast,4k,on,12,OpenArt Wonder,0.2264,240.00,Google Flow (Veo 3.1) API,0.3000,3.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Fast,720p,off,15,EvoLink API,0.0760,0.76,EvoLink API,0.0760,0.76,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Fast,720p,on,18,OpenArt Wonder,0.0792,240.00,CometAPI API,0.0800,0.80,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Fast,720p,unspecified,5,Lovart Ultimate,0.0737,199.00,Hailuo AI (MiniMax) Standard,0.0788,10.50,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Lite,1080p,off,7,fal.ai API,0.0500,0.50,fal.ai API,0.0500,0.50,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Lite,1080p,on,8,OpenArt Wonder,0.0679,240.00,Google Flow (Veo 3.1) API,0.0800,0.80,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Lite,720p,off,8,EvoLink API,0.0290,0.29,EvoLink API,0.0290,0.29,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Lite,720p,on,8,OpenArt Wonder,0.0453,240.00,Google Flow (Veo 3.1) API,0.0500,0.50,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Google Veo 3.1 Lite,720p,unspecified,4,Google Flow (Veo 3.1) Google AI Ultra 20x,0.0100,199.99,Google Flow (Veo 3.1) Google AI Plus,0.0624,4.99,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Grok Imagine 1.5,1080p,on,6,EvoLink API,0.1750,1.75,EvoLink API,0.1750,1.75,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Grok Imagine 1.5,1080p,unspecified,15,"Elyum AI Ultra (30,000 credits)",0.1242,207.00,Higgsfield API,0.2500,2.50,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Grok Imagine 1.5,480p,on,8,APIModels API,0.0300,0.30,APIModels API,0.0300,0.30,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Grok Imagine 1.5,480p,unspecified,16,"Elyum AI Ultra (30,000 credits)",0.0345,207.00,Higgsfield API,0.0800,0.80,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Grok Imagine 1.5,720p,on,8,Replicate API,0.0800,0.80,Replicate API,0.0800,0.80,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Grok Imagine 1.5,720p,unspecified,16,"Elyum AI Ultra (30,000 credits)",0.0759,207.00,Higgsfield API,0.1400,1.40,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan (Wan 4.0),1080p,on,30,PoYo AI API,0.1600,1.60,PoYo AI API,0.1600,1.60,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan (Wan 4.0),1080p,unspecified,6,"Elyum AI Ultra (30,000 credits)",0.0966,207.00,PoYo AI API,0.1600,1.60,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan (Wan 4.0),480p,on,31,PoYo AI API,0.0400,0.40,PoYo AI API,0.0400,0.40,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan (Wan 4.0),480p,unspecified,6,"Elyum AI Ultra (30,000 credits)",0.0276,207.00,PoYo AI API,0.0400,0.40,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan (Wan 4.0),720p,on,31,PoYo AI API,0.0800,0.80,PoYo AI API,0.0800,0.80,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan (Wan 4.0),720p,unspecified,6,"Elyum AI Ultra (30,000 credits)",0.0483,207.00,PoYo AI API,0.0800,0.80,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan Prime,1080p,on,4,Elyum AI API,0.2416,2.42,Elyum AI API,0.2416,2.42,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan Prime,1080p,unspecified,3,PoYo AI API,0.2520,2.52,PoYo AI API,0.2520,2.52,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan Prime,480p,on,4,Elyum AI API,0.0604,0.60,Elyum AI API,0.0604,0.60,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan Prime,480p,unspecified,3,PoYo AI API,0.0612,0.61,PoYo AI API,0.0612,0.61,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan Prime,720p,on,4,Elyum AI API,0.1208,1.21,Elyum AI API,0.1208,1.21,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+HappyWan Prime,720p,unspecified,3,PoYo AI API,0.1260,1.26,PoYo AI API,0.1260,1.26,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0,1080p,off,16,Kling AI Ultra+,0.0765,544.99,Atlas Cloud API,0.0952,0.95,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0,1080p,on,16,Kling AI Ultra+,0.1147,544.99,Atlas Cloud API,0.1428,1.43,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0,4k,off,7,OpenArt Wonder,0.2717,240.00,Kling AI API,0.4200,4.20,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0,4k,on,12,OpenArt Wonder,0.2717,240.00,Kling AI API,0.4200,4.20,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0,4k,unspecified,7,Higgsfield API,0.3151,3.15,Higgsfield API,0.3151,3.15,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0,720p,off,22,Kling AI Ultra+,0.0574,544.99,Atlas Cloud API,0.0714,0.71,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0,720p,on,19,Kling AI Ultra+,0.0861,544.99,Higgsfield API,0.1071,1.07,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0,720p,unspecified,5,Buzzy AI Infinite,0.1363,109.00,Buzzy AI Basic,0.1900,19.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0 Omni (O3),1080p,off,20,Higgsfield API,0.0860,0.86,Higgsfield API,0.0860,0.86,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0 Omni (O3),1080p,on,20,Higgsfield API,0.1075,1.08,Higgsfield API,0.1075,1.08,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0 Omni (O3),1080p,unspecified,2,Pika API Club API,0.1350,1.35,Pika API Club API,0.1350,1.35,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0 Omni (O3),4k,off,8,OpenArt Wonder,0.2717,240.00,Kling AI API,0.4200,4.20,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0 Omni (O3),4k,on,11,OpenArt Wonder,0.2717,240.00,Atlas Cloud API,0.3570,3.57,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0 Omni (O3),4k,unspecified,3,Hedra API,0.4200,4.20,Hedra API,0.4200,4.20,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0 Omni (O3),720p,off,18,Higgsfield API,0.0683,0.68,Higgsfield API,0.0683,0.68,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0 Omni (O3),720p,on,17,Higgsfield API,0.0911,0.91,Higgsfield API,0.0911,0.91,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 3.0 Omni (O3),720p,unspecified,2,Pika API Club API,0.1010,1.01,Pika API Club API,0.1010,1.01,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0,1080p,on,17,"Elyum AI Ultra (30,000 credits)",0.1725,207.00,Atlas Cloud API,0.1772,1.77,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0,1080p,unspecified,25,Kling AI Ultra+,0.1434,544.99,Higgsfield API,0.1879,1.88,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0,4k,on,5,Atlas Cloud API,0.4139,4.14,Atlas Cloud API,0.4139,4.14,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0,4k,unspecified,17,Kling AI Ultra+,0.3346,544.99,Krea API,0.4390,4.39,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0,720p,on,18,"Elyum AI Ultra (30,000 credits)",0.1173,207.00,Atlas Cloud API,0.1184,1.18,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0,720p,unspecified,27,Kling AI Ultra+,0.0956,544.99,Higgsfield API,0.1257,1.26,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0 Flash,720p,on,10,EvoLink API,0.0846,0.85,EvoLink API,0.0846,0.85,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0 Flash,720p,unspecified,13,Higgsfield Ultra 9K,0.0625,375.00,Krea API,0.0750,0.75,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0 Omni,1080p,unspecified,7,Picsart API,0.0840,0.84,Picsart API,0.0840,0.84,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.0 Omni,720p,unspecified,7,Picsart API,0.0840,0.84,Picsart API,0.0840,0.84,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.5 Preview,1080p,on,15,"Elyum AI Ultra (30,000 credits)",0.0621,207.00,PoYo AI API,0.1770,1.77,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.5 Preview,1080p,unspecified,31,Higgsfield Ultra 9K,0.1042,375.00,Krea API,0.1576,1.58,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.5 Preview,480p,on,12,Kling AI Ultra+,0.0382,544.99,PoYo AI API,0.0440,0.44,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Kling 4.5 Preview,480p,unspecified,32,Elyum AI API,0.0400,0.40,Elyum AI API,0.0400,0.40,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+LTX-2.5,1080p,on,6,fal.ai API,0.1300,1.30,fal.ai API,0.1300,1.30,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+LTX-2.5,1080p,unspecified,2,Kie.ai API,0.0780,0.78,Kie.ai API,0.0780,0.78,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+LTX-2.5,2k,on,5,fal.ai API,0.1900,1.90,fal.ai API,0.1900,1.90,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+LTX-2.5,2k,unspecified,2,Kie.ai API,0.1140,1.14,Kie.ai API,0.1140,1.14,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+LTX-2.5,4k,on,6,fal.ai API,0.3000,3.00,fal.ai API,0.3000,3.00,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+LTX-2.5,720p,on,8,Picsart API,0.0900,0.90,Picsart API,0.0900,0.90,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+LTX-2.5,720p,unspecified,3,Kie.ai API,0.0540,0.54,Kie.ai API,0.0540,0.54,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Luma Ray 3.2,1080p,off,2,Picsart API,0.3600,3.60,Picsart API,0.3600,3.60,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Luma Ray 3.2,540p,off,2,Picsart API,0.0450,0.45,Picsart API,0.0450,0.45,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Luma Ray 3.2,720p,off,2,Picsart API,0.0900,0.90,Picsart API,0.0900,0.90,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Magi-2,1080p,on,18,EvoLink API,0.0720,0.72,EvoLink API,0.0720,0.72,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Magi-2,1080p,unspecified,8,PoYo AI API,0.0700,0.70,PoYo AI API,0.0700,0.70,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 (Hailuo 3.0),2k,off,5,Pollo AI API,0.1188,1.19,Pollo AI API,0.1188,1.19,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 (Hailuo 3.0),2k,on,13,Buzzy AI Infinite,0.0886,109.00,AI/ML API API,0.0910,0.91,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 (Hailuo 3.0),2k,unspecified,15,RunningHub API,0.1200,1.20,RunningHub API,0.1200,1.20,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 (Hailuo 3.0),480p,on,3,Runware API,0.0200,0.20,Runware API,0.0200,0.20,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 (Hailuo 3.0),480p,unspecified,5,TopView Business,0.0450,75.00,Hedra API,0.0500,0.50,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 (Hailuo 3.0),768p,off,5,Pollo AI API,0.0744,0.74,Pollo AI API,0.0744,0.74,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 (Hailuo 3.0),768p,on,16,Runware API,0.0300,0.30,Runware API,0.0300,0.30,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 (Hailuo 3.0),768p,unspecified,12,Replicate API,0.0300,0.30,Replicate API,0.0300,0.30,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 Max,1080p,unspecified,5,Picsart Pro,0.0900,15.00,Picsart API,0.0960,0.96,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 Max,480p,on,5,EvoLink API,0.0480,0.48,EvoLink API,0.0480,0.48,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 Max,480p,unspecified,15,Picsart API,0.0300,0.30,Picsart API,0.0300,0.30,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 Max,768p,off,5,Dzine Max,0.0662,149.99,Pollo AI API,0.0744,0.74,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 Max,768p,on,6,CometAPI API,0.0640,0.64,CometAPI API,0.0640,0.64,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+MiniMax H3 Max,768p,unspecified,16,Picsart API,0.0480,0.48,Picsart API,0.0480,0.48,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+PixVerse V6,1080p,off,9,Kie.ai API,0.0720,0.72,Kie.ai API,0.0720,0.72,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+PixVerse V6,1080p,on,9,Kie.ai API,0.0920,0.92,Kie.ai API,0.0920,0.92,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+PixVerse V6,360p,off,7,Kie.ai API,0.0200,0.20,Kie.ai API,0.0200,0.20,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+PixVerse V6,360p,on,7,Kie.ai API,0.0280,0.28,Kie.ai API,0.0280,0.28,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+PixVerse V6,540p,off,7,Kie.ai API,0.0280,0.28,Kie.ai API,0.0280,0.28,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+PixVerse V6,540p,on,8,Kie.ai API,0.0360,0.36,Kie.ai API,0.0360,0.36,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+PixVerse V6,720p,off,9,Kie.ai API,0.0360,0.36,Kie.ai API,0.0360,0.36,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+PixVerse V6,720p,on,9,Kie.ai API,0.0480,0.48,Kie.ai API,0.0480,0.48,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Runway Gen-4 Turbo,720p,off,8,CometAPI API,0.0400,0.40,CometAPI API,0.0400,0.40,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0,1080p,on,11,"Elyum AI Ultra (30,000 credits)",0.2967,207.00,CometAPI API,0.3366,3.37,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0,1080p,unspecified,17,Krea API,0.3742,3.74,Krea API,0.3742,3.74,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0,480p,on,13,CometAPI API,0.0630,0.63,CometAPI API,0.0630,0.63,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0,480p,unspecified,23,Lovart Ultimate,0.0590,199.00,Krea API,0.0672,0.67,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0,4k,on,10,CometAPI API,0.7020,7.02,CometAPI API,0.7020,7.02,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0,4k,unspecified,16,Krea API,0.7776,7.78,Krea API,0.7776,7.78,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0,720p,on,16,CometAPI API,0.1368,1.37,CometAPI API,0.1368,1.37,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0,720p,unspecified,23,Lovart Ultimate,0.1327,199.00,MuAPI API,0.1500,1.50,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0 Fast,1080p,on,2,Atlas Cloud API,0.3484,3.48,Atlas Cloud API,0.3484,3.48,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0 Fast,480p,on,5,PiAPI API,0.0480,0.48,PiAPI API,0.0480,0.48,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0 Fast,480p,unspecified,17,Higgsfield Ultra 9K,0.0417,375.00,Krea API,0.0537,0.54,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0 Fast,720p,on,10,PiAPI API,0.0960,0.96,PiAPI API,0.0960,0.96,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0 Fast,720p,unspecified,16,Higgsfield Ultra 9K,0.1042,375.00,Krea API,0.1210,1.21,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0 Mini,480p,on,5,EvoLink API,0.0190,0.19,EvoLink API,0.0190,0.19,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0 Mini,480p,unspecified,18,Higgsfield Ultra 9K,0.0208,375.00,Krea API,0.0336,0.34,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0 Mini,720p,on,8,EvoLink API,0.0400,0.40,EvoLink API,0.0400,0.40,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.0 Mini,720p,unspecified,18,Higgsfield Ultra 9K,0.0417,375.00,Krea API,0.0756,0.76,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5,1080p,on,16,"Elyum AI Ultra (30,000 credits)",0.4002,207.00,Krea API,0.5686,5.69,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5,1080p,unspecified,31,PoYo AI API,0.5700,5.70,PoYo AI API,0.5700,5.70,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5,480p,on,21,"Elyum AI Ultra (30,000 credits)",0.0966,207.00,Replicate API,0.1028,1.03,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5,480p,unspecified,34,"Pika Fancy (base 8,550 tier)",0.1144,95.00,Higgsfield API,0.1177,1.18,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5,4k,on,12,"Elyum AI Ultra (30,000 credits)",0.9039,207.00,Krea API,0.9137,9.14,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5,4k,unspecified,17,"Pika Fancy (base 8,550 tier)",1.0156,95.00,Runway API,1.1000,11.00,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5,720p,on,17,"Elyum AI Ultra (30,000 credits)",0.2139,207.00,Krea API,0.2311,2.31,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5,720p,unspecified,33,Hedra Ultra (base $100 allowance),0.2556,100.00,Higgsfield API,0.2647,2.65,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5 Flash,480p,on,6,Krea API,0.0673,0.67,Krea API,0.0673,0.67,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5 Flash,480p,unspecified,17,Runware API,0.0678,0.68,Runware API,0.0678,0.68,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5 Flash,720p,on,6,Krea API,0.1512,1.51,Krea API,0.1512,1.51,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Seedance 2.5 Flash,720p,unspecified,16,OpenArt Wonder,0.1913,240.00,PoYo AI API,0.2050,2.05,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,1080p,on,3,Atlas Cloud API,0.0857,0.86,Atlas Cloud API,0.0857,0.86,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,1080p,unspecified,2,Kie.ai API,0.0960,0.96,Kie.ai API,0.0960,0.96,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,2k,on,3,Atlas Cloud API,0.1357,1.36,Atlas Cloud API,0.1357,1.36,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,2k,unspecified,2,Kie.ai API,0.1520,1.52,Kie.ai API,0.1520,1.52,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,4k,on,3,Atlas Cloud API,0.2786,2.79,Atlas Cloud API,0.2786,2.79,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,4k,unspecified,2,Kie.ai API,0.3120,3.12,Kie.ai API,0.3120,3.12,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,540p,on,3,Atlas Cloud API,0.0321,0.32,Atlas Cloud API,0.0321,0.32,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,540p,unspecified,2,Kie.ai API,0.0360,0.36,Kie.ai API,0.0360,0.36,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,720p,on,3,Atlas Cloud API,0.0679,0.68,Atlas Cloud API,0.0679,0.68,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Vidu Q4,720p,unspecified,2,Kie.ai API,0.0760,0.76,Kie.ai API,0.0760,0.76,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0,1080p,on,15,AI/ML API API,0.1400,1.40,AI/ML API API,0.1400,1.40,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0,1080p,unspecified,28,Higgsfield Ultra 9K,0.1250,375.00,Higgsfield API,0.1500,1.50,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0,480p,on,18,AI/ML API API,0.0350,0.35,AI/ML API API,0.0350,0.35,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0,480p,unspecified,33,Higgsfield Ultra 9K,0.0313,375.00,Higgsfield API,0.0375,0.38,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0,720p,on,16,AI/ML API API,0.0700,0.70,AI/ML API API,0.0700,0.70,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0,720p,unspecified,29,Higgsfield Ultra 9K,0.0625,375.00,Higgsfield API,0.0750,0.75,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0 Prime,1080p,on,10,Atlas Cloud API,0.2520,2.52,Atlas Cloud API,0.2520,2.52,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0 Prime,1080p,unspecified,22,"Elyum AI Ultra (30,000 credits)",0.1794,207.00,Higgsfield API,0.2100,2.10,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0 Prime,480p,on,12,CometAPI API,0.0544,0.54,CometAPI API,0.0544,0.54,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0 Prime,480p,unspecified,22,"Elyum AI Ultra (30,000 credits)",0.0483,207.00,Higgsfield API,0.0510,0.51,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0 Prime,720p,on,11,Atlas Cloud API,0.1260,1.26,Atlas Cloud API,0.1260,1.26,false,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z
+Wan 3.0 Prime,720p,unspecified,22,"Elyum AI Ultra (30,000 credits)",0.0897,207.00,Higgsfield API,0.1050,1.05,true,10,entry-vs-rate-1,2026-12-16T22:37:17.385Z

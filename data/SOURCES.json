@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-16T22:37:17.385Z",
+  "entry_price_study_sources": [
+    {
+      "key": "AV",
+      "text": "Video pricing data: AIVideoWatch (https://aivideowatch.com), CC BY 4.0. We normalized plans and recalculated costs.",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "key": "GC",
+      "text": "Subscription prices: GenCost (https://getgencost.com), CC BY 4.0. We matched plans and recalculated costs.",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "gpu_index": "GPU Economy https://gpueconomy.com (CC BY 4.0)",
+  "plan_study": "GenCost https://getgencost.com (CC BY 4.0)"
+}

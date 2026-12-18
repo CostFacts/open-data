@@ -1,0 +1,15 @@
+week_start,vintage,usd_per_gpu_hour,quotes,providers,index_base100,p25_usd_per_gpu_hour,p75_usd_per_gpu_hour,receipt
+2026-09-07,final,3.92,20,18,100,3.1225,6.0013,https://gpueconomy.com/price-index/receipts/2026-W37.csv
+2026-09-14,final,3.9,21,19,100.1,2.89,5.95,https://gpueconomy.com/price-index/receipts/2026-W38.csv
+2026-09-21,final,3.7,26,24,100.4,2.99,4.405,https://gpueconomy.com/price-index/receipts/2026-W39.csv
+2026-09-28,final,3.49,31,29,102.6,2.995,4.4,https://gpueconomy.com/price-index/receipts/2026-W40.csv
+2026-10-05,final,3.49,33,31,104.2,2.99,4.39,https://gpueconomy.com/price-index/receipts/2026-W41.csv
+2026-10-12,final,3.53,36,34,105,2.99,4.395,https://gpueconomy.com/price-index/receipts/2026-W42.csv
+2026-10-19,final,3.39,38,36,105.1,2.99,4.29,https://gpueconomy.com/price-index/receipts/2026-W43.csv
+2026-10-26,final,3.39,40,38,106.4,2.99,4.09,https://gpueconomy.com/price-index/receipts/2026-W44.csv
+2026-11-02,final,3.49,37,35,107.4,2.99,4.5,https://gpueconomy.com/price-index/receipts/2026-W45.csv
+2026-11-09,final,3.49,37,35,107.7,2.99,4.46,https://gpueconomy.com/price-index/receipts/2026-W46.csv
+2026-11-16,final,3.49,37,35,109.1,3,4.5,https://gpueconomy.com/price-index/receipts/2026-W47.csv
+2026-11-23,final,3.49,37,35,107.4,2.99,4.41,https://gpueconomy.com/price-index/receipts/2026-W48.csv
+2026-11-30,final,3.49,36,34,109.5,2.9975,4.4325,https://gpueconomy.com/price-index/receipts/2026-W49.csv
+2026-12-07,provisional,3.53,36,34,110.7,2.9975,4.5475,https://gpueconomy.com/price-index/receipts/2026-W50.csv
