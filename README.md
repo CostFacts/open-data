@@ -14,6 +14,9 @@ Small, citable datasets about what AI work actually costs, from [CostFacts](http
 
 ## Method notes
 
+Full method for every calculator and index on the site: **[METHODOLOGY.md](METHODOLOGY.md)**. Changes: [CHANGELOG.md](CHANGELOG.md).
+
+
 - `entry_price_vs_rate.csv`: an API option costs rate × 10 s (only when 10 s is an allowed length); a plan option costs the plan price to start. Groups need at least two providers; stale prices are excluded. It counts offer groups, not users or the market, and does not compare quality. Method version in the `method` column; computation time in `computed_at`.
 - Prices are list prices in USD before tax as published by the sources on the dates given. Always confirm with the vendor.
 
