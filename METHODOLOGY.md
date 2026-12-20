@@ -1,6 +1,6 @@
 # CostFacts methodology
 
-Method version: 2026-12-18
+Method version: 2026-12-20
 Public page: https://costfacts.net/en/methodology/
 
 This document describes how every figure on CostFacts (costfacts.net) and in this repository is computed. It follows the calculation engine as deployed on the date above. If this text and the website ever disagree, the website's result page (with its ruleset id) is what was actually calculated; please report the difference.
@@ -350,6 +350,19 @@ usable before expiry = min(balance, floor(monthly need / 30 × days left))
 **Ladder:** the volumes at which the cheapest plan changes, evaluated on a grid up to `max(2 × largest included, 2 × need, 10)` units. Plans with conflicting sources or a different unit are left out.
 
 **Ranking figure:** horizon (active months, default 12).
+
+**Cost per second across apps** (https://costfacts.net/en/use-cases/ai-video-subscription-cost-per-second/), for 1080p video:
+
+```
+per second       = monthly plan price × credits per second / credits included per month
+seconds included = credits included per month / credits per second   (rounded down)
+```
+
+- The figure holds only if the whole monthly allowance is used; the payment is always the full plan price.
+- Credit rates come from AIVideoWatch and are used only when the source read them from the vendor: the vendor's pricing table or the credits the vendor's app shows. A rate copied from another tier is left out.
+- Also left out: prices older than 7 days, rates without a link to a specific plan, and plans whose sources disagree on price or credits.
+- The date shown is the older of the two checks, the credit rate and the plan price.
+- One row per app, its cheapest plan and model. Rows are ordered by cost per second. Different models are price scenarios, not equal quality.
 
 ### 2.8 Workflow builder (including n8n / Make)
 
