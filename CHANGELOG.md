@@ -2,6 +2,11 @@
 
 All notable changes to the CostFacts open data. Versions follow `CITATION.cff`.
 
+## 0.3.1 — 2026-12-21
+
+- `METHODOLOGY.md` §1.4: how repeated yearly prices are corrected, and which unit a storage price is shown in. Groq speech-to-text prices added to the vendor-page sources.
+- Data files unchanged (snapshot of 16 Dec 2026).
+
 ## 0.3.0 — 2026-12-20
 
 - `METHODOLOGY.md` §2.7: how the cost per second of AI video on app subscriptions is computed, and which credit rates are left out.

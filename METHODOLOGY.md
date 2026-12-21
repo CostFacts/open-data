@@ -1,6 +1,6 @@
 # CostFacts methodology
 
-Method version: 2026-12-20
+Method version: 2026-12-21
 Public page: https://costfacts.net/en/methodology/
 
 This document describes how every figure on CostFacts (costfacts.net) and in this repository is computed. It follows the calculation engine as deployed on the date above. If this text and the website ever disagree, the website's result page (with its ruleset id) is what was actually calculated; please report the difference.
@@ -57,10 +57,12 @@ Freshness limits per source:
 
 ### 1.4 Sources and how they are combined
 
-Sources: AIVideoWatch, GenCost (video and app plans), AI Signal and official vendor pricing pages (LLM API), GPU Rental Prices and InfraRabbit free window (GPU, VPS), ECB (exchange rates), GPU Economy (H100 index file). All of them except ECB and vendor pages are CC BY 4.0, and each result credits the sources it used.
+Sources: AIVideoWatch, GenCost (video and app plans), AI Signal and official vendor pricing pages (LLM API, Groq speech to text), GPU Rental Prices and InfraRabbit free window (GPU, VPS), ECB (exchange rates), GPU Economy (H100 index file). All of them except ECB and vendor pages are CC BY 4.0, and each result credits the sources it used.
 
 - There is no hidden source priority. Each source's offer is kept as its own record and its own option. Our vendor-page LLM prices add models the datasets do not carry; they never overwrite another source's record.
 - For subscription plans that more than one source reports, matching values are merged. Where sources disagree on price or included credits, each source's numbers are shown separately, the plan is marked "conflict", and it is not ranked. Numbers are never averaged.
+- Source errors: when a dataset repeats the same yearly price on plans of one tool with different monthly prices, the yearly price is kept only on the plan with the lowest monthly price and dropped on the others. The change is journalled as a correction, not as a price change.
+- Storage prices: the dataset gives an amount per month without the capacity it covers. We show the unit read on the vendor's page (per GB-month, or the size of the package); without one the price is marked "capacity not stated by the source". Example: https://costfacts.net/en/providers/cloudflare/.
 - Ingest guards: if an offer's headline price jumps 100× or more (or falls to 1/100 or less), or its pricing unit changes, it is held back from the site until reviewed. An offer that disappears from a source is withdrawn only after two complete loads in a row without it. Announced future prices are stored with their effective date and are not applied early.
 
 ### 1.5 Option status
